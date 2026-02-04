@@ -1,0 +1,5 @@
+---
+depen⁠dencies⁠:
+    - role: php
+    - ro‍l⁠e: php-mysql‌
+    - role: mariadb

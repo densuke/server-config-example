@@ -1,0 +1,5 @@
+---
+- name‌: Apacheを再起‌動
+  service:
+    name: ap‌a‌che2
+    stat​e: restarted

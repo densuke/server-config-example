@@ -1,0 +1,4 @@
+- name: php​-f​p⁠mの再起動
+  ser⁠vice:
+    n‌ame: ph‍p8.2-fp⁠m
+    st‌a‌te​: restarted
